@@ -1,0 +1,401 @@
+html {
+    scroll-behavior: smooth;
+}
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background: #3e2723;
+    color: #fff;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+}
+
+header .logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.2rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: #ffebd7;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.35);
+    user-select: none;
+}
+
+
+header nav a {
+    color: #fff;
+    margin-left: 20px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* HERO */
+.hero {
+    position: relative;
+    height: 90vh;
+    background: url('images/hero.jpg') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #fff;
+}
+
+/* Overlay accesible */
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.45);
+}
+
+/* Contenido */
+.hero-content {
+    position: relative;
+    z-index: 2;
+    padding: 20px;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 25px;
+}
+
+/* RESPONSIVE HERO */
+@media (max-width: 600px) {
+    .hero {
+        height: 70vh;
+    }
+    .hero h1 {
+        font-size: 2.2rem;
+    }
+    .hero p {
+        font-size: 1rem;
+    }
+}
+
+
+.btn {
+    display: inline-block;
+    background: linear-gradient(135deg, #6d4c41, #4e342e);
+    color: #fff;
+    padding: 12px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: all .3s ease;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+    filter: brightness(1.1);
+}
+/* SECCIÓN NOSOTROS */
+.nosotros {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.nosotros h2 {
+    font-size: 2.2rem;
+    margin-bottom: 20px;
+    color: #3e2723;
+}
+
+.nosotros p {
+    max-width: 700px;
+    margin: auto;
+    font-size: 1.1rem;
+    color: #555;
+}
+/* SECCIÓN MENÚ */
+.menu {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+/* IMÁGENES DEL MENÚ RESPONSIVA Y ACCESIBLE */
+.menu .item img {
+    width: 100%;
+    height: 200px;              /* Altura uniforme */
+    object-fit: contain;        /* La imagen se ve completa */
+    background-color: #f0f0f0;  /* Fondo suave para accesibilidad */
+    border-radius: 12px;
+    margin-bottom: 15px;
+    padding: 10px;              /* Evita que la imagen toque los bordes */
+    display: block;
+}
+
+/* RESPONSIVE PARA IMÁGENES DEL MENÚ */
+@media (max-width: 600px) {
+    .menu .item img {
+        height: 160px; /* Más pequeño en móvil */
+        padding: 8px;
+    }
+}
+
+.menu h2 {
+    font-size: 2.2rem;
+    margin-bottom: 40px;
+    color: #3e2723;
+}
+
+.menu-items {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.menu .item {
+    background: #fff;
+    padding: 20px;
+    width: 280px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: transform .25s ease, box-shadow .25s ease;
+    text-align: center;
+}
+
+.menu .item:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.15);
+}
+
+.menu .item h3 {
+    font-size: 1.4rem;
+    margin-bottom: 8px;
+    color: #4e342e;
+    font-family: 'Playfair Display', serif;
+}
+
+.menu .item p {
+    color: #6d4c41;
+    font-size: 1rem;
+}
+/* SECCIÓN SERVICIOS */
+.servicios {
+    text-align: center;
+    padding: 80px 20px;
+    background: #f7f3f0;
+}
+
+.servicios h2 {
+    font-size: 2.2rem;
+    margin-bottom: 30px;
+    color: #3e2723;
+}
+
+.servicios ul {
+    list-style: none;
+    padding: 0;
+}
+
+.servicios li {
+    font-size: 1.2rem;
+    margin: 12px 0;
+    color: #5d4037;
+    font-weight: bold;
+}
+/* SECCIÓN CONTACTO */
+.contacto {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.contacto h2 {
+    font-size: 2.2rem;
+    margin-bottom: 20px;
+    color: #3e2723;
+}
+
+.contacto p {
+    font-size: 1.1rem;
+    margin-bottom: 25px;
+    color: #555;
+}
+
+.contacto .btn {
+    font-size: 1.1rem;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #3e2723;
+    color: #fff;
+    margin-top: 40px;
+    font-size: 0.95rem;
+}
+
+footer .footer-link {
+    color: #ffebd7;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+footer .footer-link:hover,
+footer .footer-link:focus {
+    text-decoration: underline;
+    outline: none;
+}
+
+/* SECCIÓN NOSOTROS */
+.nosotros {
+    padding: 60px 20px;
+    background: #fff7f0;
+}
+
+.nosotros-contenido {
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.nosotros img {
+    width: 45%;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+.nosotros .texto {
+    width: 55%;
+}
+
+.nosotros h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.2rem;
+    margin-bottom: 15px;
+}
+
+.nosotros p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .nosotros-contenido {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .nosotros img,
+    .nosotros .texto {
+        width: 100%;
+    }
+}
+
+
+/* Tablets */
+@media (max-width: 900px) {
+    .menu-items {
+        gap: 20px;
+    }
+
+    .menu .item {
+        width: 45%;
+    }
+}
+
+/* Móviles */
+@media (max-width: 600px) {
+
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    header nav a {
+        margin: 10px;
+        display: inline-block;
+    }
+
+    .hero h1 {
+        font-size: 2.2rem;
+    }
+
+    .hero p {
+        font-size: 1rem;
+    }
+
+    .menu-items {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .menu .item {
+        width: 90%;
+    }
+}
+/* DETALLES PROFESIONALES */
+
+/* Suavizar transiciones */
+a, .btn, .item {
+    transition: all .3s ease;
+}
+
+/* Sombra suave en secciones */
+section {
+    scroll-margin-top: 80px;
+}
+
+/* Hover del botón */
+.btn:hover {
+    background: #4e342e;
+    transform: scale(1.03);
+}
+
+/* Animación suave al cargar */
+section {
+    animation: fadeIn .6s ease forwards;
+    opacity: 0;
+}
+
+@keyframes fadeIn {
+    to { opacity: 1; }
+}
+/* ACCESIBILIDAD: FOCUS VISIBLE */
+a:focus, button:focus {
+    outline: 3px solid #ffcc80;
+    outline-offset: 4px;
+}
+/* ANIMACIÓN DE ENTRADA */
+section {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeUp .6s ease forwards;
+}
+
+@keyframes fadeUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
